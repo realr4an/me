@@ -114,7 +114,6 @@ export function renderPortfolio(language, base) {
               <span aria-hidden="true">Ⅱ</span>
             </button>
           </div>
-          <p class="lead">${page.lead}</p>
           <div class="actions">
             <a class="button primary" href="#projects">${page.cta}</a>
             ${cvLinks("button")}

@@ -155,11 +155,6 @@ h1 {
   cursor: pointer;
 }
 .typewriter-control:hover { background: var(--accent); }
-.lead {
-  font-size: clamp(1.06rem, 2.3vw, 1.55rem);
-  max-width: 34ch;
-  line-height: 1.5;
-}
 .portrait {
   display: block;
   width: clamp(7rem, 21vw, 17.5rem);
@@ -324,4 +319,27 @@ h1 {
 }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
+  .portrait { animation: ease-in 480ms settle-in; }
+  .stages a > span, .source > span { transition: transform 180ms ease-out; }
+  .stages a:is(:hover, :focus-visible) > span { transform: translate(3px, 3px); }
+  .source:is(:hover, :focus-visible) > span { transform: translate(3px, -3px); }
+  .project { transition: border-color 180ms ease-out; }
+
+  @supports (animation-timeline: view()) {
+    .project {
+      animation: linear both settle-in;
+      animation-timeline: view();
+      animation-range: entry 0% entry 75%;
+    }
+  }
+}
+
+.project:focus-within { border-color: var(--accent); }
+@media (hover: hover) {
+  .project:hover { border-color: var(--accent); }
+}
+
+@keyframes settle-in {
+  from { transform: translateY(12px); }
+  to { transform: translateY(0); }
 }
