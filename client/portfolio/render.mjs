@@ -26,9 +26,16 @@ export function renderPortfolio(language, base) {
   const page = copy[language];
   const german = language === "de";
   const home = german ? base + "de/" : base;
-  const cv = base + (german ? "cv-de.pdf" : "cv.pdf");
   const languageLink = german ? base : base + "de/";
   const alternate = german ? "en" : "de";
+  const cvLinks = (className = "") =>
+    [language, alternate]
+      .map(lang => {
+        const file = lang === "de" ? "cv-de.pdf" : "cv.pdf";
+        const styling = className ? ` class="${className}"` : "";
+        return `<a${styling} href="${base}${file}" hreflang="${lang}" download>${escape(page.cv[lang])}</a>`;
+      })
+      .join("");
   const title = "Duncan Scholle | Applied AI, Machine Learning & AI Systems";
   const navigation = [3, 0, 1, 2, 4, 5]
     .map(index => `<a href="#${ids[index]}">${escape(page.nav[index])}</a>`)
@@ -99,7 +106,7 @@ export function renderPortfolio(language, base) {
           <p class="lead">${page.lead}</p>
           <div class="actions">
             <a class="button primary" href="#projects">${page.cta}</a>
-            <a class="button" href="${cv}" download>${page.cv}</a>
+            ${cvLinks("button")}
           </div>
         </div>
         <img class="portrait" src="${base}portrait.webp" alt="" width="510" height="525" fetchpriority="high">
@@ -124,7 +131,7 @@ export function renderPortfolio(language, base) {
     </section>
   </main>
   <footer class="site-footer" id="contact">
-    <div class="section wrap"><h2>${page.nav[5]}</h2><div class="contacts">${contacts}<a href="${cv}" download>${page.cv}</a></div></div>
+    <div class="section wrap"><h2>${page.nav[5]}</h2><div class="contacts">${contacts}${cvLinks()}</div></div>
   </footer>
 </body>
 </html>`;

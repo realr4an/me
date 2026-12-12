@@ -68,7 +68,7 @@ export const copy = {
     focus: "AI Engineering · Applied AI · AI Systems & Infrastructure",
     lead: "I train and fine-tune models, design hybrid AI pipelines and deploy them on the hardware that fits the task.",
     cta: "Explore my projects",
-    cv: "Download CV (PDF)",
+    cv: { en: "English CV (PDF)", de: "German CV (PDF)" },
     thesis: "Bachelor’s thesis",
     stages: [[2, "Data & inputs"], [3, "Model architecture"], [6, "System evaluation"], [7, "Inference & deployment"]],
     about:
@@ -186,7 +186,7 @@ export const copy = {
     focus: "AI Engineering · Applied AI · AI Systems & Infrastructure",
     lead: "Ich trainiere Modelle, entwickle hybride KI-Pipelines und implementiere vollständige Systeme auf der passenden Zielhardware.",
     cta: "Projekte ansehen",
-    cv: "Lebenslauf herunterladen (PDF)",
+    cv: { de: "Lebenslauf Deutsch (PDF)", en: "Lebenslauf Englisch (PDF)" },
     thesis: "Bachelorarbeit",
     stages: [[2, "Daten & Eingaben"], [3, "Modellarchitektur"], [6, "Systemevaluation"], [7, "Inferenz & Deployment"]],
     about:
