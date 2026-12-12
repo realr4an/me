@@ -66,6 +66,11 @@ export const copy = {
       "Contact",
     ],
     focus: "AI Engineering · Applied AI · AI Systems & Infrastructure",
+    typewriter: {
+      phrases: ["End-to-end AI systems", "Computer vision", "Model training & fine-tuning", "Hardware-aware inference"],
+      pause: "Pause text animation",
+      resume: "Resume text animation",
+    },
     lead: "I train and fine-tune models, design hybrid AI pipelines and deploy them on the hardware that fits the task.",
     cta: "Explore my projects",
     cv: { en: "English CV (PDF)", de: "German CV (PDF)" },
@@ -184,6 +189,11 @@ export const copy = {
       "Kontakt",
     ],
     focus: "AI Engineering · Applied AI · AI Systems & Infrastructure",
+    typewriter: {
+      phrases: ["End-to-End-KI-Systeme", "Computer Vision", "Modelltraining & Fine-Tuning", "Inferenz auf Zielhardware"],
+      pause: "Textanimation pausieren",
+      resume: "Textanimation fortsetzen",
+    },
     lead: "Ich trainiere Modelle, entwickle hybride KI-Pipelines und implementiere vollständige Systeme auf der passenden Zielhardware.",
     cta: "Projekte ansehen",
     cv: { de: "Lebenslauf Deutsch (PDF)", en: "Lebenslauf Englisch (PDF)" },

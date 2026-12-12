@@ -68,6 +68,7 @@ export function renderPortfolio(language, base) {
   const stages = page.stages
     .map(([step, label]) => `<li><a href="#step-${step}">${escape(label)} <span aria-hidden="true">↘</span></a></li>`)
     .join("");
+  const { phrases, pause, resume } = page.typewriter;
 
   return `<!doctype html>
 <html lang="${language}">
@@ -87,6 +88,7 @@ export function renderPortfolio(language, base) {
   <meta property="og:image" content="${canonical}portrait.webp">
   <link rel="icon" type="image/webp" href="${base}portrait.webp">
   <link rel="stylesheet" href="/portfolio/styles.css">
+  <script type="module" src="/portfolio/typewriter.mjs"></script>
 </head>
 <body>
   <a class="skip" href="#main">${page.skip}</a>
@@ -103,6 +105,15 @@ export function renderPortfolio(language, base) {
         <div class="hero-copy">
           <p class="focus">${page.focus}</p>
           <h1>Duncan Scholle</h1>
+          <div class="typewriter">
+            <p class="typewriter-text" aria-hidden="true">
+              <span class="typewriter-value">${escape(phrases[0])}</span>
+              ${phrases.map(phrase => `<span class="typewriter-phrase">${escape(phrase)}</span>`).join("")}
+            </p>
+            <button type="button" class="typewriter-control" hidden aria-label="${escape(pause)}" data-pause="${escape(pause)}" data-resume="${escape(resume)}">
+              <span aria-hidden="true">Ⅱ</span>
+            </button>
+          </div>
           <p class="lead">${page.lead}</p>
           <div class="actions">
             <a class="button primary" href="#projects">${page.cta}</a>
