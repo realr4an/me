@@ -68,7 +68,7 @@ export function renderPortfolio(language, base) {
   const stages = page.stages
     .map(([step, label]) => `<li><a href="#step-${step}">${escape(label)} <span aria-hidden="true">↘</span></a></li>`)
     .join("");
-  const { phrases, pause, resume } = page.typewriter;
+  const { prefix, phrases, pause, resume } = page.typewriter;
 
   return `<!doctype html>
 <html lang="${language}">
@@ -107,8 +107,8 @@ export function renderPortfolio(language, base) {
           <h1>Duncan Scholle</h1>
           <div class="typewriter">
             <p class="typewriter-text" aria-hidden="true">
-              <span class="typewriter-value">${escape(phrases[0])}</span>
-              ${phrases.map(phrase => `<span class="typewriter-phrase">${escape(phrase)}</span>`).join("")}
+              <span><span class="typewriter-prefix">${escape(prefix)}</span> <span class="typewriter-value">${escape(phrases[0])}</span></span>
+              ${phrases.map(phrase => `<span class="typewriter-phrase">${escape(prefix)} <span>${escape(phrase)}</span></span>`).join("")}
             </p>
             <button type="button" class="typewriter-control" hidden aria-label="${escape(pause)}" data-pause="${escape(pause)}" data-resume="${escape(resume)}">
               <span aria-hidden="true">Ⅱ</span>

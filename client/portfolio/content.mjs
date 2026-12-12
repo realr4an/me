@@ -67,7 +67,13 @@ export const copy = {
     ],
     focus: "AI Engineering · Applied AI · AI Systems & Infrastructure",
     typewriter: {
-      phrases: ["End-to-end AI systems", "Computer vision", "Model training & fine-tuning", "Hardware-aware inference"],
+      prefix: "I",
+      phrases: [
+        "build end-to-end AI systems.",
+        "train and fine-tune neural networks.",
+        "combine AI with classical image processing.",
+        "optimise inference on target hardware.",
+      ],
       pause: "Pause text animation",
       resume: "Resume text animation",
     },
@@ -189,7 +195,13 @@ export const copy = {
     ],
     focus: "AI Engineering · Applied AI · AI Systems & Infrastructure",
     typewriter: {
-      phrases: ["End-to-End-KI-Systeme", "Computer Vision", "Modelltraining & Fine-Tuning", "Inferenz auf Zielhardware"],
+      prefix: "Ich",
+      phrases: [
+        "entwickle vollständige KI-Systeme.",
+        "trainiere neuronale Netze.",
+        "verbinde KI mit klassischer Bildverarbeitung.",
+        "optimiere Inferenz auf Zielhardware.",
+      ],
       pause: "Textanimation pausieren",
       resume: "Textanimation fortsetzen",
     },

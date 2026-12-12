@@ -3,7 +3,7 @@ const value = typewriter.querySelector(".typewriter-value");
 const control = typewriter.querySelector(".typewriter-control");
 const icon = control.firstElementChild;
 const phrases = Array.from(
-  typewriter.querySelectorAll(".typewriter-phrase"),
+  typewriter.querySelectorAll(".typewriter-phrase > span"),
   item => item.textContent,
 );
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
